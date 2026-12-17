@@ -12,11 +12,10 @@ para compartirlos con mis compañeros.
 
 | Archivo | Qué es | Cómo abrirlo |
 |---|---|---|
-| `Diagrama-viajes-intermedia-corregido.drawio` | Diagrama de clases UML (versión final corregida): página 1 clases del dominio, página 2 tablas de la base de datos | [app.diagrams.net](https://app.diagrams.net) |
-| `diagrama-clases.drawio` | Primera versión del diagrama de clases (se deja como historial) | app.diagrams.net |
-| `Diagrama-casos-de-uso.drawio` | Diagrama de casos de uso (cliente y administrador) | app.diagrams.net |
+| `Diagrama-viajes-intermedia-corregido.drawio` | Diagrama de clases UML (versión final): página 1 clases del dominio, página 2 tablas de la base de datos | [app.diagrams.net](https://app.diagrams.net) |
+| `Diagrama-casos-de-uso.drawio` | Diagrama de casos de uso, versión final (cliente y administrador) | app.diagrams.net |
 | `BPMN-Viajes-Aventura-completo.bpm` / `.png` / `.bpmn` | BPMN completo del proceso (carriles Cliente, Sistema, Administrador): catálogo, reserva y cancelación | Bizagi Modeler (`.bpm`), cualquier visor de imágenes (`.png`) o herramienta BPMN 2.0 (`.bpmn`) |
-| `BPMN-Reserva-de-paquete.bpm` / `.png` / `.bpmn` | Versión anterior: BPMN solo de la reserva de un paquete | Igual que el anterior |
+| `BPMN-Reserva-de-paquete.bpm` / `.png` / `.bpmn` | Versión anterior del BPMN, solo la reserva de un paquete (se deja como historial) | Igual que el anterior |
 
 El BPMN que se entrega es el **completo**, porque el profesor pidió un solo diagrama.
 
