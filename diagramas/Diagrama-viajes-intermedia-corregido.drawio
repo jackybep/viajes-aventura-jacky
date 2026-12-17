@@ -1,0 +1,783 @@
+<mxfile host="app.diagrams.net" pages="2">
+  <diagram name="Clases del dominio" id="T44OuGporIjCt21m2B3R">
+    <mxGraphModel dx="1178" dy="619" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2200" pageHeight="1858" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;align=left;fontStyle=1;fontSize=28;fontColor=#193957;" value="Viajes Aventura   /   Diagrama de clases UML" vertex="1">
+          <mxGeometry height="50" width="1400" x="40" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario" parent="1" style="swimlane;startSize=42;horizontal=1;collapsible=0;swimlaneFillColor=#ffffff;fontSize=20;fontStyle=1;" value="Usuario" vertex="1">
+          <mxGeometry height="694" width="564" x="40" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario_a0" parent="Usuario" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="− idUsuario: int" vertex="1">
+          <mxGeometry height="28" width="562" x="1" y="42" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario_a1" parent="Usuario" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="− nombre: str" vertex="1">
+          <mxGeometry height="28" width="562" x="1" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario_a2" parent="Usuario" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="− apellido: str" vertex="1">
+          <mxGeometry height="28" width="562" x="1" y="98" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario_a3" parent="Usuario" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="− correo: str" vertex="1">
+          <mxGeometry height="28" width="562" x="1" y="126" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario_a4" parent="Usuario" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="− hashContrasena: bytes" vertex="1">
+          <mxGeometry height="28" width="562" x="1" y="154" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario_a5" parent="Usuario" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="− rol: str" vertex="1">
+          <mxGeometry height="28" width="562" x="1" y="182" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario_sep" parent="Usuario" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#193957;" value="" vertex="1">
+          <mxGeometry height="8" width="562" x="1" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario_m0" parent="Usuario" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ Usuario( )" vertex="1">
+          <mxGeometry height="28" width="562" x="1" y="218" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario_m1" parent="Usuario" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ get idUsuario(): int" vertex="1">
+          <mxGeometry height="28" width="562" x="1" y="246" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario_m2" parent="Usuario" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ set idUsuario(i  int): void" vertex="1">
+          <mxGeometry height="28" width="562" x="1" y="274" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario_m3" parent="Usuario" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ get nombre(): str" vertex="1">
+          <mxGeometry height="28" width="562" x="1" y="302" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario_m4" parent="Usuario" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ set nombre(n  str): void" vertex="1">
+          <mxGeometry height="28" width="562" x="1" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario_m5" parent="Usuario" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ get apellido(): str" vertex="1">
+          <mxGeometry height="28" width="562" x="1" y="358" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario_m6" parent="Usuario" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ set apellido(a  str): void" vertex="1">
+          <mxGeometry height="28" width="562" x="1" y="386" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario_m7" parent="Usuario" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ get correo(): str" vertex="1">
+          <mxGeometry height="28" width="562" x="1" y="414" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario_m8" parent="Usuario" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ set correo(c  str): void" vertex="1">
+          <mxGeometry height="28" width="562" x="1" y="442" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario_m9" parent="Usuario" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ get hashContrasena(): bytes" vertex="1">
+          <mxGeometry height="28" width="562" x="1" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario_m10" parent="Usuario" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ set hashContrasena(h  bytes): void" vertex="1">
+          <mxGeometry height="28" width="562" x="1" y="498" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario_m11" parent="Usuario" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ get rol(): str" vertex="1">
+          <mxGeometry height="28" width="562" x="1" y="526" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario_m12" parent="Usuario" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ set rol(r  str): void" vertex="1">
+          <mxGeometry height="28" width="562" x="1" y="554" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario_m13" parent="Usuario" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ esAdministrador(): bool" vertex="1">
+          <mxGeometry height="28" width="562" x="1" y="582" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario_m14" parent="Usuario" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ esCliente(): bool" vertex="1">
+          <mxGeometry height="28" width="562" x="1" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario_m15" parent="Usuario" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ verificarContrasena(contrasena: str): bool" vertex="1">
+          <mxGeometry height="28" width="562" x="1" y="638" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario_m16" parent="Usuario" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ nombreCompleto(): str" vertex="1">
+          <mxGeometry height="28" width="562" x="1" y="666" as="geometry" />
+        </mxCell>
+        <mxCell id="Destino" parent="1" style="swimlane;startSize=42;horizontal=1;collapsible=0;swimlaneFillColor=#ffffff;fontSize=20;fontStyle=1;" value="Destino" vertex="1">
+          <mxGeometry height="498" width="564" x="40" y="950" as="geometry" />
+        </mxCell>
+        <mxCell id="Destino_a0" parent="Destino" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="− idDestino: int" vertex="1">
+          <mxGeometry height="28" width="562" x="1" y="42" as="geometry" />
+        </mxCell>
+        <mxCell id="Destino_a1" parent="Destino" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="− nombre: str" vertex="1">
+          <mxGeometry height="28" width="562" x="1" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="Destino_a2" parent="Destino" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="− descripcion: str" vertex="1">
+          <mxGeometry height="28" width="562" x="1" y="98" as="geometry" />
+        </mxCell>
+        <mxCell id="Destino_a3" parent="Destino" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="− costo: float" vertex="1">
+          <mxGeometry height="28" width="562" x="1" y="126" as="geometry" />
+        </mxCell>
+        <mxCell id="Destino_sep" parent="Destino" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#193957;" value="" vertex="1">
+          <mxGeometry height="8" width="562" x="1" y="154" as="geometry" />
+        </mxCell>
+        <mxCell id="Destino_m0" parent="Destino" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ Destino( )" vertex="1">
+          <mxGeometry height="28" width="562" x="1" y="162" as="geometry" />
+        </mxCell>
+        <mxCell id="Destino_m1" parent="Destino" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ get idDestino(): int" vertex="1">
+          <mxGeometry height="28" width="562" x="1" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="Destino_m2" parent="Destino" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ set idDestino(i  int): void" vertex="1">
+          <mxGeometry height="28" width="562" x="1" y="218" as="geometry" />
+        </mxCell>
+        <mxCell id="Destino_m3" parent="Destino" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ get nombre(): str" vertex="1">
+          <mxGeometry height="28" width="562" x="1" y="246" as="geometry" />
+        </mxCell>
+        <mxCell id="Destino_m4" parent="Destino" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ set nombre(n  str): void" vertex="1">
+          <mxGeometry height="28" width="562" x="1" y="274" as="geometry" />
+        </mxCell>
+        <mxCell id="Destino_m5" parent="Destino" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ get descripcion(): str" vertex="1">
+          <mxGeometry height="28" width="562" x="1" y="302" as="geometry" />
+        </mxCell>
+        <mxCell id="Destino_m6" parent="Destino" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ set descripcion(d  str): void" vertex="1">
+          <mxGeometry height="28" width="562" x="1" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="Destino_m7" parent="Destino" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ get costo(): float" vertex="1">
+          <mxGeometry height="28" width="562" x="1" y="358" as="geometry" />
+        </mxCell>
+        <mxCell id="Destino_m8" parent="Destino" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ set costo(c  float): void" vertex="1">
+          <mxGeometry height="28" width="562" x="1" y="386" as="geometry" />
+        </mxCell>
+        <mxCell id="Destino_m9" parent="Destino" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ actualizarCosto(n  float): void" vertex="1">
+          <mxGeometry height="28" width="562" x="1" y="414" as="geometry" />
+        </mxCell>
+        <mxCell id="Destino_m10" parent="Destino" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ esCostoValido(): bool" vertex="1">
+          <mxGeometry height="28" width="562" x="1" y="442" as="geometry" />
+        </mxCell>
+        <mxCell id="Destino_m11" parent="Destino" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ mostrarInfo(): str" vertex="1">
+          <mxGeometry height="28" width="562" x="1" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteTuristico" parent="1" style="swimlane;startSize=42;horizontal=1;collapsible=0;swimlaneFillColor=#ffffff;fontSize=20;fontStyle=1;" value="PaqueteTuristico" vertex="1">
+          <mxGeometry height="778" width="794" x="1300" y="950" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteTuristico_a0" parent="PaqueteTuristico" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="− idPaquete: int" vertex="1">
+          <mxGeometry height="28" width="792" x="1" y="42" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteTuristico_a1" parent="PaqueteTuristico" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="− nombre: str" vertex="1">
+          <mxGeometry height="28" width="792" x="1" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteTuristico_a2" parent="PaqueteTuristico" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="− fechaInicio: date" vertex="1">
+          <mxGeometry height="28" width="792" x="1" y="98" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteTuristico_a3" parent="PaqueteTuristico" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="− fechaFin: date" vertex="1">
+          <mxGeometry height="28" width="792" x="1" y="126" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteTuristico_a4" parent="PaqueteTuristico" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="− cupos: int" vertex="1">
+          <mxGeometry height="28" width="792" x="1" y="154" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteTuristico_a5" parent="PaqueteTuristico" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="− destinos: list[Destino]" vertex="1">
+          <mxGeometry height="28" width="792" x="1" y="182" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteTuristico_sep" parent="PaqueteTuristico" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#193957;" value="" vertex="1">
+          <mxGeometry height="8" width="792" x="1" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteTuristico_m0" parent="PaqueteTuristico" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ PaqueteTuristico( )" vertex="1">
+          <mxGeometry height="28" width="792" x="1" y="218" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteTuristico_m1" parent="PaqueteTuristico" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ get idPaquete(): int" vertex="1">
+          <mxGeometry height="28" width="792" x="1" y="246" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteTuristico_m2" parent="PaqueteTuristico" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ set idPaquete(i  int): void" vertex="1">
+          <mxGeometry height="28" width="792" x="1" y="274" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteTuristico_m3" parent="PaqueteTuristico" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ get nombre(): str" vertex="1">
+          <mxGeometry height="28" width="792" x="1" y="302" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteTuristico_m4" parent="PaqueteTuristico" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ set nombre(n  str): void" vertex="1">
+          <mxGeometry height="28" width="792" x="1" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteTuristico_m5" parent="PaqueteTuristico" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ get fechaInicio(): date" vertex="1">
+          <mxGeometry height="28" width="792" x="1" y="358" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteTuristico_m6" parent="PaqueteTuristico" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ set fechaInicio(f  date): void" vertex="1">
+          <mxGeometry height="28" width="792" x="1" y="386" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteTuristico_m7" parent="PaqueteTuristico" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ get fechaFin(): date" vertex="1">
+          <mxGeometry height="28" width="792" x="1" y="414" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteTuristico_m8" parent="PaqueteTuristico" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ set fechaFin(f  date): void" vertex="1">
+          <mxGeometry height="28" width="792" x="1" y="442" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteTuristico_m9" parent="PaqueteTuristico" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ get cupos(): int" vertex="1">
+          <mxGeometry height="28" width="792" x="1" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteTuristico_m10" parent="PaqueteTuristico" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ set cupos(c  int): void" vertex="1">
+          <mxGeometry height="28" width="792" x="1" y="498" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteTuristico_m11" parent="PaqueteTuristico" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ get destinos(): list[Destino]" vertex="1">
+          <mxGeometry height="28" width="792" x="1" y="526" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteTuristico_m12" parent="PaqueteTuristico" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ agregarDestino(d  Destino): void" vertex="1">
+          <mxGeometry height="28" width="792" x="1" y="554" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteTuristico_m13" parent="PaqueteTuristico" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ quitarDestino(q  Destino): void" vertex="1">
+          <mxGeometry height="28" width="792" x="1" y="582" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteTuristico_m14" parent="PaqueteTuristico" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ calcularCostoTotal(): float" vertex="1">
+          <mxGeometry height="28" width="792" x="1" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteTuristico_m15" parent="PaqueteTuristico" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ tieneCupos(c  int): bool" vertex="1">
+          <mxGeometry height="28" width="792" x="1" y="638" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteTuristico_m16" parent="PaqueteTuristico" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ descontarCupos(c  int): void" vertex="1">
+          <mxGeometry height="28" width="792" x="1" y="666" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteTuristico_m17" parent="PaqueteTuristico" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ liberarCupos(c  int): void" vertex="1">
+          <mxGeometry height="28" width="792" x="1" y="694" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteTuristico_m18" parent="PaqueteTuristico" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ calcularDuracionDias(): int" vertex="1">
+          <mxGeometry height="28" width="792" x="1" y="722" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteTuristico_m19" parent="PaqueteTuristico" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ mostrarInfo(): str" vertex="1">
+          <mxGeometry height="28" width="792" x="1" y="750" as="geometry" />
+        </mxCell>
+        <mxCell id="Reserva" parent="1" style="swimlane;startSize=42;horizontal=1;collapsible=0;swimlaneFillColor=#ffffff;fontSize=20;fontStyle=1;" value="Reserva" vertex="1">
+          <mxGeometry height="778.0" width="794" x="1300" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="Reserva_a0" parent="Reserva" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="− idReserva: int" vertex="1">
+          <mxGeometry height="28" width="792" x="1" y="42" as="geometry" />
+        </mxCell>
+        <mxCell id="Reserva_a1" parent="Reserva" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="− idUsuario: int" vertex="1">
+          <mxGeometry height="28" width="792" x="1" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="Reserva_a2" parent="Reserva" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="− idPaquete: int" vertex="1">
+          <mxGeometry height="28" width="792" x="1" y="98" as="geometry" />
+        </mxCell>
+        <mxCell id="Reserva_a3" parent="Reserva" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="− fechaReserva: date" vertex="1">
+          <mxGeometry height="28" width="792" x="1" y="126" as="geometry" />
+        </mxCell>
+        <mxCell id="Reserva_a4" parent="Reserva" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="− cantidadPersonas: int" vertex="1">
+          <mxGeometry height="28" width="792" x="1" y="154" as="geometry" />
+        </mxCell>
+        <mxCell id="Reserva_a5" parent="Reserva" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="− total: float" vertex="1">
+          <mxGeometry height="28" width="792" x="1" y="182" as="geometry" />
+        </mxCell>
+        <mxCell id="Reserva_a6" parent="Reserva" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="− estado: str  {confirmada | cancelacion_solicitada | cancelada}" vertex="1">
+          <mxGeometry height="28" width="792" x="1" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="Reserva_sep" parent="Reserva" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#193957;" value="" vertex="1">
+          <mxGeometry height="8" width="792" x="1" y="238" as="geometry" />
+        </mxCell>
+        <mxCell id="Reserva_m0" parent="Reserva" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ Reserva( )" vertex="1">
+          <mxGeometry height="28" width="792" x="1" y="246" as="geometry" />
+        </mxCell>
+        <mxCell id="Reserva_m1" parent="Reserva" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ get idReserva(): int" vertex="1">
+          <mxGeometry height="28" width="792" x="1" y="274" as="geometry" />
+        </mxCell>
+        <mxCell id="Reserva_m2" parent="Reserva" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ set idReserva(i  int): void" vertex="1">
+          <mxGeometry height="28" width="792" x="1" y="302" as="geometry" />
+        </mxCell>
+        <mxCell id="Reserva_m3" parent="Reserva" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ get idUsuario(): int" vertex="1">
+          <mxGeometry height="28" width="792" x="1" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="Reserva_m4" parent="Reserva" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ set idUsuario(i  int): void" vertex="1">
+          <mxGeometry height="28" width="792" x="1" y="358" as="geometry" />
+        </mxCell>
+        <mxCell id="Reserva_m5" parent="Reserva" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ get idPaquete(): int" vertex="1">
+          <mxGeometry height="28" width="792" x="1" y="386" as="geometry" />
+        </mxCell>
+        <mxCell id="Reserva_m6" parent="Reserva" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ set idPaquete(i  int): void" vertex="1">
+          <mxGeometry height="28" width="792" x="1" y="414" as="geometry" />
+        </mxCell>
+        <mxCell id="Reserva_m7" parent="Reserva" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ get fechaReserva(): date" vertex="1">
+          <mxGeometry height="28" width="792" x="1" y="442" as="geometry" />
+        </mxCell>
+        <mxCell id="Reserva_m8" parent="Reserva" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ set fechaReserva(f  date): void" vertex="1">
+          <mxGeometry height="28" width="792" x="1" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="Reserva_m9" parent="Reserva" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ get cantidadPersonas(): int" vertex="1">
+          <mxGeometry height="28" width="792" x="1" y="498" as="geometry" />
+        </mxCell>
+        <mxCell id="Reserva_m10" parent="Reserva" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ set cantidadPersonas(c  int): void" vertex="1">
+          <mxGeometry height="28" width="792" x="1" y="526" as="geometry" />
+        </mxCell>
+        <mxCell id="Reserva_m11" parent="Reserva" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ get total(): float" vertex="1">
+          <mxGeometry height="28" width="792" x="1" y="554" as="geometry" />
+        </mxCell>
+        <mxCell id="Reserva_m12" parent="Reserva" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ set total(t  float): void" vertex="1">
+          <mxGeometry height="28" width="792" x="1" y="582" as="geometry" />
+        </mxCell>
+        <mxCell id="Reserva_m13" parent="Reserva" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ get estado(): str" vertex="1">
+          <mxGeometry height="28" width="792" x="1" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="Reserva_m14" parent="Reserva" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ set estado(e  str): void" vertex="1">
+          <mxGeometry height="28" width="792" x="1" y="638" as="geometry" />
+        </mxCell>
+        <mxCell id="Reserva_m15" parent="Reserva" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ calcularTotal(c  float): float" vertex="1">
+          <mxGeometry height="28" width="792" x="1" y="666" as="geometry" />
+        </mxCell>
+        <mxCell id="Reserva_solcanc" parent="Reserva" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ solicitarCancelacion(): void" vertex="1">
+          <mxGeometry height="28" width="792" x="1" y="694.0" as="geometry" />
+        </mxCell><mxCell id="Reserva_m16" parent="Reserva" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ cancelar(): void" vertex="1">
+          <mxGeometry height="28" width="792" x="1" y="722.0" as="geometry" />
+        </mxCell>
+        <mxCell id="Reserva_m17" parent="Reserva" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ estaConfirmada(): bool" vertex="1">
+          <mxGeometry height="28" width="792" x="1" y="750.0" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteDestino" parent="1" style="swimlane;startSize=42;horizontal=1;collapsible=0;swimlaneFillColor=#ffffff;fontSize=20;fontStyle=1;" value="PaqueteDestino" vertex="1">
+          <mxGeometry height="330" width="480" x="712" y="1034" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteDestino_a0" parent="PaqueteDestino" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="− idPaquete: int" vertex="1">
+          <mxGeometry height="28" width="478" x="1" y="42" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteDestino_a1" parent="PaqueteDestino" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="− idDestino: int" vertex="1">
+          <mxGeometry height="28" width="478" x="1" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteDestino_sep" parent="PaqueteDestino" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#193957;" value="" vertex="1">
+          <mxGeometry height="8" width="478" x="1" y="98" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteDestino_m0" parent="PaqueteDestino" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ PaqueteDestino( )" vertex="1">
+          <mxGeometry height="28" width="478" x="1" y="106" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteDestino_m1" parent="PaqueteDestino" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ get idPaquete(): int" vertex="1">
+          <mxGeometry height="28" width="478" x="1" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteDestino_m2" parent="PaqueteDestino" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ set idPaquete(i  int): void" vertex="1">
+          <mxGeometry height="28" width="478" x="1" y="162" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteDestino_m3" parent="PaqueteDestino" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ get idDestino(): int" vertex="1">
+          <mxGeometry height="28" width="478" x="1" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteDestino_m4" parent="PaqueteDestino" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ set idDestino(i  int): void" vertex="1">
+          <mxGeometry height="28" width="478" x="1" y="218" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteDestino_m5" parent="PaqueteDestino" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ perteneceAPaquete(id_paquete: int): bool" vertex="1">
+          <mxGeometry height="28" width="478" x="1" y="246" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteDestino_m6" parent="PaqueteDestino" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ contieneDestino(id_destino: int): bool" vertex="1">
+          <mxGeometry height="28" width="478" x="1" y="274" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteDestino_m7" parent="PaqueteDestino" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;" value="+ mostrarInfo(): str" vertex="1">
+          <mxGeometry height="28" width="478" x="1" y="302" as="geometry" />
+        </mxCell>
+        <mxCell id="UsuarioReserva" edge="1" parent="1" source="Usuario" style="exitX=1;exitY=0.5;entryX=0;entryY=0.4627;edgeStyle=none;endArrow=open;endFill=0;strokeWidth=2;strokeColor=#206360;fontColor=#193957;fontSize=16;labelBackgroundColor=#ffffff;" target="Reserva" value="realiza">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="UsuarioReserva0" connectable="0" parent="UsuarioReserva" style="edgeLabel;resizable=0;fontSize=16;fontStyle=1;fontColor=#193957;align=center;verticalAlign=middle;labelBackgroundColor=#ffffff;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.75" as="geometry">
+            <mxPoint y="-18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UsuarioReserva1" connectable="0" parent="UsuarioReserva" style="edgeLabel;resizable=0;fontSize=16;fontStyle=1;fontColor=#193957;align=center;verticalAlign=middle;labelBackgroundColor=#ffffff;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.75" as="geometry">
+            <mxPoint y="-18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ReservaPaqueteTuristico" edge="1" parent="1" source="Reserva" style="exitX=0.5;exitY=1;entryX=0.5;entryY=0;edgeStyle=none;endArrow=open;endFill=0;strokeWidth=2;strokeColor=#206360;fontColor=#193957;fontSize=16;labelBackgroundColor=#ffffff;" target="PaqueteTuristico" value="corresponde a">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ReservaPaqueteTuristico0" connectable="0" parent="ReservaPaqueteTuristico" style="edgeLabel;resizable=0;fontSize=16;fontStyle=1;fontColor=#193957;align=center;verticalAlign=middle;labelBackgroundColor=#ffffff;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="-0.75" as="geometry">
+            <mxPoint x="28" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ReservaPaqueteTuristico1" connectable="0" parent="ReservaPaqueteTuristico" style="edgeLabel;resizable=0;fontSize=16;fontStyle=1;fontColor=#193957;align=center;verticalAlign=middle;labelBackgroundColor=#ffffff;" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.75" as="geometry">
+            <mxPoint x="28" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DestinoPaqueteDestino" edge="1" parent="1" source="Destino" style="exitX=1;exitY=0.5;entryX=0;entryY=0.5;edgeStyle=none;endArrow=open;endFill=0;strokeWidth=2;strokeColor=#206360;fontColor=#193957;fontSize=16;labelBackgroundColor=#ffffff;" target="PaqueteDestino" value="figura en">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="DestinoPaqueteDestino0" connectable="0" parent="DestinoPaqueteDestino" style="edgeLabel;resizable=0;fontSize=16;fontStyle=1;fontColor=#193957;align=center;verticalAlign=middle;labelBackgroundColor=#ffffff;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.75" as="geometry">
+            <mxPoint y="-18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DestinoPaqueteDestino1" connectable="0" parent="DestinoPaqueteDestino" style="edgeLabel;resizable=0;fontSize=16;fontStyle=1;fontColor=#193957;align=center;verticalAlign=middle;labelBackgroundColor=#ffffff;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.75" as="geometry">
+            <mxPoint y="-18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PaqueteDestinoPaqueteTuristico" edge="1" parent="1" source="PaqueteDestino" style="exitX=1;exitY=0.5;entryX=0;entryY=0.3201;edgeStyle=none;endArrow=open;endFill=0;strokeWidth=2;strokeColor=#206360;fontColor=#193957;fontSize=16;labelBackgroundColor=#ffffff;" target="PaqueteTuristico" value="vincula">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteDestinoPaqueteTuristico0" connectable="0" parent="PaqueteDestinoPaqueteTuristico" style="edgeLabel;resizable=0;fontSize=16;fontStyle=1;fontColor=#193957;align=center;verticalAlign=middle;labelBackgroundColor=#ffffff;" value="1..*" vertex="1">
+          <mxGeometry relative="1" x="-0.75" as="geometry">
+            <mxPoint y="-18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PaqueteDestinoPaqueteTuristico1" connectable="0" parent="PaqueteDestinoPaqueteTuristico" style="edgeLabel;resizable=0;fontSize=16;fontStyle=1;fontColor=#193957;align=center;verticalAlign=middle;labelBackgroundColor=#ffffff;" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.75" as="geometry">
+            <mxPoint y="-18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Modelo con tabla intermedia" id="pag-bd">
+    <mxGraphModel dx="2231" dy="1474" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2200" pageHeight="1746" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Viajes Aventura   /   Clases con claves de la base de datos" style="text;align=left;fontStyle=1;fontSize=28;fontColor=#193957;" vertex="1" parent="1">
+          <mxGeometry x="40" y="15" width="1400" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario" value="Usuario" style="swimlane;startSize=42;horizontal=1;collapsible=0;fillColor=#193957;swimlaneFillColor=#ffffff;fontColor=#ffffff;fontSize=20;fontStyle=1;strokeColor=#193957;" vertex="1" parent="1">
+          <mxGeometry x="40" y="90" width="564" height="694" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario_a0" value="− idUsuario: int" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Usuario">
+          <mxGeometry x="1" y="42" width="562" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario_a1" value="− nombre: str" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Usuario">
+          <mxGeometry x="1" y="70" width="562" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario_a2" value="− apellido: str" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Usuario">
+          <mxGeometry x="1" y="98" width="562" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario_a3" value="− correo: str" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Usuario">
+          <mxGeometry x="1" y="126" width="562" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario_a4" value="− hashContrasena: bytes" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Usuario">
+          <mxGeometry x="1" y="154" width="562" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario_a5" value="− rol: str" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Usuario">
+          <mxGeometry x="1" y="182" width="562" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#193957;" vertex="1" parent="Usuario">
+          <mxGeometry x="1" y="210" width="562" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario_m0" value="+ Usuario( )" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Usuario">
+          <mxGeometry x="1" y="218" width="562" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario_m1" value="+ get idUsuario(): int" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Usuario">
+          <mxGeometry x="1" y="246" width="562" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario_m2" value="+ set idUsuario(i  int): void" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Usuario">
+          <mxGeometry x="1" y="274" width="562" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario_m3" value="+ get nombre(): str" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Usuario">
+          <mxGeometry x="1" y="302" width="562" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario_m4" value="+ set nombre(n  str): void" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Usuario">
+          <mxGeometry x="1" y="330" width="562" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario_m5" value="+ get apellido(): str" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Usuario">
+          <mxGeometry x="1" y="358" width="562" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario_m6" value="+ set apellido(a  str): void" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Usuario">
+          <mxGeometry x="1" y="386" width="562" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario_m7" value="+ get correo(): str" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Usuario">
+          <mxGeometry x="1" y="414" width="562" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario_m8" value="+ set correo(c  str): void" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Usuario">
+          <mxGeometry x="1" y="442" width="562" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario_m9" value="+ get hashContrasena(): bytes" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Usuario">
+          <mxGeometry x="1" y="470" width="562" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario_m10" value="+ set hashContrasena(h  bytes): void" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Usuario">
+          <mxGeometry x="1" y="498" width="562" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario_m11" value="+ get rol(): str" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Usuario">
+          <mxGeometry x="1" y="526" width="562" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario_m12" value="+ set rol(r  str): void" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Usuario">
+          <mxGeometry x="1" y="554" width="562" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario_m13" value="+ esAdministrador(): bool" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Usuario">
+          <mxGeometry x="1" y="582" width="562" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario_m14" value="+ esCliente(): bool" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Usuario">
+          <mxGeometry x="1" y="610" width="562" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario_m15" value="+ verificarContrasena(contrasena: str): bool" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Usuario">
+          <mxGeometry x="1" y="638" width="562" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Usuario_m16" value="+ nombreCompleto(): str" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Usuario">
+          <mxGeometry x="1" y="666" width="562" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Destino" value="Destino" style="swimlane;startSize=42;horizontal=1;collapsible=0;fillColor=#193957;swimlaneFillColor=#ffffff;fontColor=#ffffff;fontSize=20;fontStyle=1;strokeColor=#193957;" vertex="1" parent="1">
+          <mxGeometry x="40" y="950" width="564" height="498" as="geometry" />
+        </mxCell>
+        <mxCell id="Destino_a0" value="− idDestino: int" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Destino">
+          <mxGeometry x="1" y="42" width="562" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Destino_a1" value="− nombre: str" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Destino">
+          <mxGeometry x="1" y="70" width="562" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Destino_a2" value="− descripcion: str" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Destino">
+          <mxGeometry x="1" y="98" width="562" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Destino_a3" value="− costo: float" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Destino">
+          <mxGeometry x="1" y="126" width="562" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Destino_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#193957;" vertex="1" parent="Destino">
+          <mxGeometry x="1" y="154" width="562" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="Destino_m0" value="+ Destino( )" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Destino">
+          <mxGeometry x="1" y="162" width="562" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Destino_m1" value="+ get idDestino(): int" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Destino">
+          <mxGeometry x="1" y="190" width="562" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Destino_m2" value="+ set idDestino(i  int): void" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Destino">
+          <mxGeometry x="1" y="218" width="562" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Destino_m3" value="+ get nombre(): str" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Destino">
+          <mxGeometry x="1" y="246" width="562" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Destino_m4" value="+ set nombre(n  str): void" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Destino">
+          <mxGeometry x="1" y="274" width="562" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Destino_m5" value="+ get descripcion(): str" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Destino">
+          <mxGeometry x="1" y="302" width="562" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Destino_m6" value="+ set descripcion(d  str): void" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Destino">
+          <mxGeometry x="1" y="330" width="562" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Destino_m7" value="+ get costo(): float" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Destino">
+          <mxGeometry x="1" y="358" width="562" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Destino_m8" value="+ set costo(c  float): void" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Destino">
+          <mxGeometry x="1" y="386" width="562" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Destino_m9" value="+ actualizarCosto(n  float): void" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Destino">
+          <mxGeometry x="1" y="414" width="562" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Destino_m10" value="+ esCostoValido(): bool" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Destino">
+          <mxGeometry x="1" y="442" width="562" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Destino_m11" value="+ mostrarInfo(): str" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Destino">
+          <mxGeometry x="1" y="470" width="562" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteTuristico" value="PaqueteTuristico" style="swimlane;startSize=42;horizontal=1;collapsible=0;fillColor=#193957;swimlaneFillColor=#ffffff;fontColor=#ffffff;fontSize=20;fontStyle=1;strokeColor=#193957;" vertex="1" parent="1">
+          <mxGeometry x="1300" y="950" width="794" height="666" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteTuristico_a0" value="− idPaquete: int" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="PaqueteTuristico">
+          <mxGeometry x="1" y="42" width="792" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteTuristico_a1" value="− nombre: str" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="PaqueteTuristico">
+          <mxGeometry x="1" y="70" width="792" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteTuristico_a2" value="− fechaInicio: date" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="PaqueteTuristico">
+          <mxGeometry x="1" y="98" width="792" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteTuristico_a3" value="− fechaFin: date" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="PaqueteTuristico">
+          <mxGeometry x="1" y="126" width="792" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteTuristico_a4" value="− cupos: int" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="PaqueteTuristico">
+          <mxGeometry x="1" y="154" width="792" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteTuristico_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#193957;" vertex="1" parent="PaqueteTuristico">
+          <mxGeometry x="1" y="182" width="792" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteTuristico_m0" value="+ PaqueteTuristico( )" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="PaqueteTuristico">
+          <mxGeometry x="1" y="190" width="792" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteTuristico_m1" value="+ get idPaquete(): int" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="PaqueteTuristico">
+          <mxGeometry x="1" y="218" width="792" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteTuristico_m2" value="+ set idPaquete(i  int): void" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="PaqueteTuristico">
+          <mxGeometry x="1" y="246" width="792" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteTuristico_m3" value="+ get nombre(): str" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="PaqueteTuristico">
+          <mxGeometry x="1" y="274" width="792" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteTuristico_m4" value="+ set nombre(n  str): void" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="PaqueteTuristico">
+          <mxGeometry x="1" y="302" width="792" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteTuristico_m5" value="+ get fechaInicio(): date" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="PaqueteTuristico">
+          <mxGeometry x="1" y="330" width="792" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteTuristico_m6" value="+ set fechaInicio(f  date): void" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="PaqueteTuristico">
+          <mxGeometry x="1" y="358" width="792" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteTuristico_m7" value="+ get fechaFin(): date" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="PaqueteTuristico">
+          <mxGeometry x="1" y="386" width="792" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteTuristico_m8" value="+ set fechaFin(f  date): void" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="PaqueteTuristico">
+          <mxGeometry x="1" y="414" width="792" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteTuristico_m9" value="+ get cupos(): int" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="PaqueteTuristico">
+          <mxGeometry x="1" y="442" width="792" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteTuristico_m10" value="+ set cupos(c  int): void" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="PaqueteTuristico">
+          <mxGeometry x="1" y="470" width="792" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteTuristico_m11" value="+ calcularCostoTotal(): float" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="PaqueteTuristico">
+          <mxGeometry x="1" y="498" width="792" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteTuristico_m12" value="+ tieneCupos(c  int): bool" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="PaqueteTuristico">
+          <mxGeometry x="1" y="526" width="792" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteTuristico_m13" value="+ descontarCupos(c  int): void" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="PaqueteTuristico">
+          <mxGeometry x="1" y="554" width="792" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteTuristico_m14" value="+ liberarCupos(c  int): void" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="PaqueteTuristico">
+          <mxGeometry x="1" y="582" width="792" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteTuristico_m15" value="+ calcularDuracionDias(): int" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="PaqueteTuristico">
+          <mxGeometry x="1" y="610" width="792" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteTuristico_m16" value="+ mostrarInfo(): str" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="PaqueteTuristico">
+          <mxGeometry x="1" y="638" width="792" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Reserva" value="Reserva" style="swimlane;startSize=42;horizontal=1;collapsible=0;fillColor=#193957;swimlaneFillColor=#ffffff;fontColor=#ffffff;fontSize=20;fontStyle=1;strokeColor=#193957;" vertex="1" parent="1">
+          <mxGeometry x="1300" y="90" width="794" height="778.0" as="geometry" />
+        </mxCell>
+        <mxCell id="Reserva_a0" value="− idReserva: int" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Reserva">
+          <mxGeometry x="1" y="42" width="792" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Reserva_a1" value="− idUsuario: int" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Reserva">
+          <mxGeometry x="1" y="70" width="792" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Reserva_a2" value="− idPaquete: int" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Reserva">
+          <mxGeometry x="1" y="98" width="792" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Reserva_a3" value="− fechaReserva: date" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Reserva">
+          <mxGeometry x="1" y="126" width="792" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Reserva_a4" value="− cantidadPersonas: int" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Reserva">
+          <mxGeometry x="1" y="154" width="792" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Reserva_a5" value="− total: float" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Reserva">
+          <mxGeometry x="1" y="182" width="792" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Reserva_a6" value="− estado: str  {confirmada | cancelacion_solicitada | cancelada}" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Reserva">
+          <mxGeometry x="1" y="210" width="792" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Reserva_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#193957;" vertex="1" parent="Reserva">
+          <mxGeometry x="1" y="238" width="792" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="Reserva_m0" value="+ Reserva( )" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Reserva">
+          <mxGeometry x="1" y="246" width="792" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Reserva_m1" value="+ get idReserva(): int" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Reserva">
+          <mxGeometry x="1" y="274" width="792" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Reserva_m2" value="+ set idReserva(i  int): void" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Reserva">
+          <mxGeometry x="1" y="302" width="792" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Reserva_m3" value="+ get idUsuario(): int" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Reserva">
+          <mxGeometry x="1" y="330" width="792" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Reserva_m4" value="+ set idUsuario(i  int): void" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Reserva">
+          <mxGeometry x="1" y="358" width="792" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Reserva_m5" value="+ get idPaquete(): int" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Reserva">
+          <mxGeometry x="1" y="386" width="792" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Reserva_m6" value="+ set idPaquete(i  int): void" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Reserva">
+          <mxGeometry x="1" y="414" width="792" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Reserva_m7" value="+ get fechaReserva(): date" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Reserva">
+          <mxGeometry x="1" y="442" width="792" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Reserva_m8" value="+ set fechaReserva(f  date): void" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Reserva">
+          <mxGeometry x="1" y="470" width="792" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Reserva_m9" value="+ get cantidadPersonas(): int" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Reserva">
+          <mxGeometry x="1" y="498" width="792" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Reserva_m10" value="+ set cantidadPersonas(c  int): void" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Reserva">
+          <mxGeometry x="1" y="526" width="792" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Reserva_m11" value="+ get total(): float" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Reserva">
+          <mxGeometry x="1" y="554" width="792" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Reserva_m12" value="+ set total(t  float): void" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Reserva">
+          <mxGeometry x="1" y="582" width="792" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Reserva_m13" value="+ get estado(): str" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Reserva">
+          <mxGeometry x="1" y="610" width="792" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Reserva_m14" value="+ set estado(e  str): void" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Reserva">
+          <mxGeometry x="1" y="638" width="792" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Reserva_m15" value="+ calcularTotal(c  float): float" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Reserva">
+          <mxGeometry x="1" y="666" width="792" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Reserva_solcanc" value="+ solicitarCancelacion(): void" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Reserva">
+          <mxGeometry x="1" y="694.0" width="792" height="28" as="geometry" />
+        </mxCell><mxCell id="Reserva_m16" value="+ cancelar(): void" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Reserva">
+          <mxGeometry x="1" y="722.0" width="792" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="Reserva_m17" value="+ estaConfirmada(): bool" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="Reserva">
+          <mxGeometry x="1" y="750.0" width="792" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteDestino" value="PaqueteDestino" style="swimlane;startSize=42;horizontal=1;collapsible=0;fillColor=#193957;swimlaneFillColor=#ffffff;fontColor=#ffffff;fontSize=20;fontStyle=1;strokeColor=#193957;" vertex="1" parent="1">
+          <mxGeometry x="712.0" y="1034.0" width="480" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteDestino_a0" value="− idPaquete: int" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="PaqueteDestino">
+          <mxGeometry x="1" y="42" width="478" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteDestino_a1" value="− idDestino: int" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="PaqueteDestino">
+          <mxGeometry x="1" y="70" width="478" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteDestino_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#193957;" vertex="1" parent="PaqueteDestino">
+          <mxGeometry x="1" y="98" width="478" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteDestino_m0" value="+ PaqueteDestino( )" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="PaqueteDestino">
+          <mxGeometry x="1" y="106" width="478" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteDestino_m1" value="+ get idPaquete(): int" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="PaqueteDestino">
+          <mxGeometry x="1" y="134" width="478" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteDestino_m2" value="+ set idPaquete(i  int): void" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="PaqueteDestino">
+          <mxGeometry x="1" y="162" width="478" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteDestino_m3" value="+ get idDestino(): int" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="PaqueteDestino">
+          <mxGeometry x="1" y="190" width="478" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteDestino_m4" value="+ set idDestino(i  int): void" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="PaqueteDestino">
+          <mxGeometry x="1" y="218" width="478" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteDestino_m5" value="+ perteneceAPaquete(id_paquete: int): bool" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="PaqueteDestino">
+          <mxGeometry x="1" y="246" width="478" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteDestino_m6" value="+ contieneDestino(id_destino: int): bool" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="PaqueteDestino">
+          <mxGeometry x="1" y="274" width="478" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteDestino_m7" value="+ mostrarInfo(): str" style="text;align=left;spacingLeft=12;verticalAlign=middle;fontSize=17;strokeColor=none;fillColor=none;fontColor=#193957;" vertex="1" parent="PaqueteDestino">
+          <mxGeometry x="1" y="302" width="478" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="UsuarioReserva" value="realiza" style="exitX=1;exitY=0.5;entryX=0;entryY=0.4627;edgeStyle=none;endArrow=open;endFill=0;strokeWidth=2;strokeColor=#206360;fontColor=#193957;fontSize=16;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="Usuario" target="Reserva">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="UsuarioReserva0" value="1" style="edgeLabel;resizable=0;fontSize=16;fontStyle=1;fontColor=#193957;align=center;verticalAlign=middle;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="UsuarioReserva">
+          <mxGeometry x="-0.75" relative="1" as="geometry">
+            <mxPoint y="-18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UsuarioReserva1" value="0..*" style="edgeLabel;resizable=0;fontSize=16;fontStyle=1;fontColor=#193957;align=center;verticalAlign=middle;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="UsuarioReserva">
+          <mxGeometry x="0.75" relative="1" as="geometry">
+            <mxPoint y="-18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ReservaPaqueteTuristico" value="corresponde a" style="exitX=0.5;exitY=1;entryX=0.5;entryY=0;edgeStyle=none;endArrow=open;endFill=0;strokeWidth=2;strokeColor=#206360;fontColor=#193957;fontSize=16;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="Reserva" target="PaqueteTuristico">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ReservaPaqueteTuristico0" value="0..*" style="edgeLabel;resizable=0;fontSize=16;fontStyle=1;fontColor=#193957;align=center;verticalAlign=middle;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="ReservaPaqueteTuristico">
+          <mxGeometry x="-0.75" relative="1" as="geometry">
+            <mxPoint x="28" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ReservaPaqueteTuristico1" value="1" style="edgeLabel;resizable=0;fontSize=16;fontStyle=1;fontColor=#193957;align=center;verticalAlign=middle;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="ReservaPaqueteTuristico">
+          <mxGeometry x="0.75" relative="1" as="geometry">
+            <mxPoint x="28" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DestinoPaqueteDestino" value="figura en" style="exitX=1;exitY=0.5;entryX=0;entryY=0.5;edgeStyle=none;endArrow=open;endFill=0;strokeWidth=2;strokeColor=#206360;fontColor=#193957;fontSize=16;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="Destino" target="PaqueteDestino">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="DestinoPaqueteDestino0" value="1" style="edgeLabel;resizable=0;fontSize=16;fontStyle=1;fontColor=#193957;align=center;verticalAlign=middle;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="DestinoPaqueteDestino">
+          <mxGeometry x="-0.75" relative="1" as="geometry">
+            <mxPoint y="-18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DestinoPaqueteDestino1" value="0..*" style="edgeLabel;resizable=0;fontSize=16;fontStyle=1;fontColor=#193957;align=center;verticalAlign=middle;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="DestinoPaqueteDestino">
+          <mxGeometry x="0.75" relative="1" as="geometry">
+            <mxPoint y="-18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PaqueteDestinoPaqueteTuristico" value="vincula" style="exitX=1;exitY=0.5;entryX=0;entryY=0.3739;edgeStyle=none;endArrow=open;endFill=0;strokeWidth=2;strokeColor=#206360;fontColor=#193957;fontSize=16;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="PaqueteDestino" target="PaqueteTuristico">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PaqueteDestinoPaqueteTuristico0" value="1..*" style="edgeLabel;resizable=0;fontSize=16;fontStyle=1;fontColor=#193957;align=center;verticalAlign=middle;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="PaqueteDestinoPaqueteTuristico">
+          <mxGeometry x="-0.75" relative="1" as="geometry">
+            <mxPoint y="-18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PaqueteDestinoPaqueteTuristico1" value="1" style="edgeLabel;resizable=0;fontSize=16;fontStyle=1;fontColor=#193957;align=center;verticalAlign=middle;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="PaqueteDestinoPaqueteTuristico">
+          <mxGeometry x="0.75" relative="1" as="geometry">
+            <mxPoint y="-18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="key" value="PaqueteDestino representa la tabla paquete_destino. Sus dos identificadores forman la clave primaria compuesta.&lt;br&gt;En el código, PaqueteTuristico tiene destinos: list[Destino] (página 1). En la base de datos esa lista no es una columna: se guarda como filas de paquete_destino, por eso aquí no aparece ese atributo." style="text;align=left;fontSize=18;fontColor=#193957;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1646" width="2000" height="90" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

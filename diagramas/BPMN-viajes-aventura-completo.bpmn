@@ -1,0 +1,695 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions xmlns="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" id="Definitions_1" targetNamespace="http://viajesaventura.cl/bpmn">
+  <category id="Cat_Grp_cat"><categoryValue id="CV_Grp_cat" value="Gestión del catálogo (destinos y paquetes)"/></category>
+  <category id="Cat_Grp_res"><categoryValue id="CV_Grp_res" value="Registro y reserva de paquete"/></category>
+  <category id="Cat_Grp_can"><categoryValue id="CV_Grp_can" value="Historial y cancelación de reserva"/></category>
+  <collaboration id="Collab_1">
+    <participant id="Pool_1" name="Viajes Aventura - Gestión, reserva y cancelación" processRef="Proc_1"/>
+    <group id="Grp_cat" categoryValueRef="CV_Grp_cat"/>
+    <group id="Grp_res" categoryValueRef="CV_Grp_res"/>
+    <group id="Grp_can" categoryValueRef="CV_Grp_can"/>
+  </collaboration>
+  <process id="Proc_1" name="Viajes Aventura - Gestión, reserva y cancelación" isExecutable="false">
+    <laneSet id="LaneSet_1">
+      <lane id="Lane_0" name="Cliente">
+        <flowNodeRef>Ini</flowNodeRef>
+        <flowNodeRef>G_cuenta</flowNodeRef>
+        <flowNodeRef>T_reg</flowNodeRef>
+        <flowNodeRef>T_login</flowNodeRef>
+        <flowNodeRef>T_consultar</flowNodeRef>
+        <flowNodeRef>T_elegir</flowNodeRef>
+        <flowNodeRef>T_confirm</flowNodeRef>
+        <flowNodeRef>G_conf</flowNodeRef>
+        <flowNodeRef>Fin_desc</flowNodeRef>
+        <flowNodeRef>T_hist</flowNodeRef>
+        <flowNodeRef>G_cancel</flowNodeRef>
+        <flowNodeRef>Fin_ok</flowNodeRef>
+      </lane>
+      <lane id="Lane_1" name="Sistema">
+        <flowNodeRef>T_valid_adm</flowNodeRef>
+        <flowNodeRef>G_cred_adm</flowNodeRef>
+        <flowNodeRef>T_val_dest</flowNodeRef>
+        <flowNodeRef>G_dest</flowNodeRef>
+        <flowNodeRef>T_save_dest</flowNodeRef>
+        <flowNodeRef>Fin_dest</flowNodeRef>
+        <flowNodeRef>T_val_paq</flowNodeRef>
+        <flowNodeRef>G_paq</flowNodeRef>
+        <flowNodeRef>T_costo_paq</flowNodeRef>
+        <flowNodeRef>T_save_paq</flowNodeRef>
+        <flowNodeRef>Fin_paq</flowNodeRef>
+        <flowNodeRef>T_val_reg</flowNodeRef>
+        <flowNodeRef>G_reg</flowNodeRef>
+        <flowNodeRef>T_save_usr</flowNodeRef>
+        <flowNodeRef>T_valid</flowNodeRef>
+        <flowNodeRef>G_cred</flowNodeRef>
+        <flowNodeRef>T_listar</flowNodeRef>
+        <flowNodeRef>T_verif</flowNodeRef>
+        <flowNodeRef>G_cupos</flowNodeRef>
+        <flowNodeRef>T_costo</flowNodeRef>
+        <flowNodeRef>P_split</flowNodeRef>
+        <flowNodeRef>T_guardar</flowNodeRef>
+        <flowNodeRef>T_descontar</flowNodeRef>
+        <flowNodeRef>P_join</flowNodeRef>
+        <flowNodeRef>T_obt</flowNodeRef>
+        <flowNodeRef>T_solic</flowNodeRef>
+        <flowNodeRef>Fin_solic</flowNodeRef>
+        <flowNodeRef>T_pend</flowNodeRef>
+        <flowNodeRef>T_cancelar</flowNodeRef>
+        <flowNodeRef>Fin_cancel</flowNodeRef>
+      </lane>
+      <lane id="Lane_2" name="Administrador">
+        <flowNodeRef>Ini_adm</flowNodeRef>
+        <flowNodeRef>T_login_adm</flowNodeRef>
+        <flowNodeRef>G_menu</flowNodeRef>
+        <flowNodeRef>T_dest</flowNodeRef>
+        <flowNodeRef>T_paq</flowNodeRef>
+        <flowNodeRef>T_revisar</flowNodeRef>
+        <flowNodeRef>G_aprueba</flowNodeRef>
+        <flowNodeRef>T_rechazar</flowNodeRef>
+        <flowNodeRef>Fin_rech</flowNodeRef>
+      </lane>
+    </laneSet>
+    <startEvent id="Ini_adm" name="Administrador quiere gestionar">
+      <outgoing>F_0</outgoing>
+    </startEvent>
+    <task id="T_login_adm" name="Iniciar sesión">
+      <incoming>F_0</incoming>
+      <incoming>F_4</incoming>
+      <outgoing>F_1</outgoing>
+    </task>
+    <task id="T_valid_adm" name="Validar credenciales y rol de administrador">
+      <incoming>F_1</incoming>
+      <outgoing>F_2</outgoing>
+    </task>
+    <exclusiveGateway id="G_cred_adm" name="¿Credenciales válidas?">
+      <incoming>F_2</incoming>
+      <outgoing>F_3</outgoing>
+      <outgoing>F_4</outgoing>
+    </exclusiveGateway>
+    <exclusiveGateway id="G_menu" name="¿Qué desea gestionar?">
+      <incoming>F_3</incoming>
+      <outgoing>F_5</outgoing>
+      <outgoing>F_6</outgoing>
+      <outgoing>F_7</outgoing>
+    </exclusiveGateway>
+    <task id="T_dest" name="Registrar, listar, modificar o eliminar destino">
+      <incoming>F_5</incoming>
+      <incoming>F_11</incoming>
+      <outgoing>F_8</outgoing>
+    </task>
+    <task id="T_val_dest" name="Validar datos del destino">
+      <incoming>F_8</incoming>
+      <outgoing>F_9</outgoing>
+    </task>
+    <exclusiveGateway id="G_dest" name="¿Datos válidos?">
+      <incoming>F_9</incoming>
+      <outgoing>F_10</outgoing>
+      <outgoing>F_11</outgoing>
+    </exclusiveGateway>
+    <task id="T_save_dest" name="Guardar destino">
+      <incoming>F_10</incoming>
+      <outgoing>F_12</outgoing>
+    </task>
+    <endEvent id="Fin_dest" name="Destino actualizado">
+      <incoming>F_12</incoming>
+    </endEvent>
+    <task id="T_paq" name="Crear, listar, modificar o eliminar paquete con destinos">
+      <incoming>F_6</incoming>
+      <incoming>F_16</incoming>
+      <outgoing>F_13</outgoing>
+    </task>
+    <task id="T_val_paq" name="Validar datos del paquete (fechas, cupos, destinos)">
+      <incoming>F_13</incoming>
+      <outgoing>F_14</outgoing>
+    </task>
+    <exclusiveGateway id="G_paq" name="¿Datos válidos?">
+      <incoming>F_14</incoming>
+      <outgoing>F_15</outgoing>
+      <outgoing>F_16</outgoing>
+    </exclusiveGateway>
+    <task id="T_costo_paq" name="Calcular costo total según destinos">
+      <incoming>F_15</incoming>
+      <outgoing>F_17</outgoing>
+    </task>
+    <task id="T_save_paq" name="Guardar paquete">
+      <incoming>F_17</incoming>
+      <outgoing>F_18</outgoing>
+    </task>
+    <endEvent id="Fin_paq" name="Catálogo actualizado">
+      <incoming>F_18</incoming>
+    </endEvent>
+    <startEvent id="Ini" name="Cliente quiere reservar">
+      <outgoing>F_19</outgoing>
+    </startEvent>
+    <exclusiveGateway id="G_cuenta" name="¿Tiene cuenta?">
+      <incoming>F_19</incoming>
+      <outgoing>F_20</outgoing>
+      <outgoing>F_21</outgoing>
+    </exclusiveGateway>
+    <task id="T_reg" name="Registrarse (nombre, correo y contraseña)">
+      <incoming>F_21</incoming>
+      <incoming>F_25</incoming>
+      <outgoing>F_22</outgoing>
+    </task>
+    <task id="T_val_reg" name="Validar datos del registro">
+      <incoming>F_22</incoming>
+      <outgoing>F_23</outgoing>
+    </task>
+    <exclusiveGateway id="G_reg" name="¿Datos válidos?">
+      <incoming>F_23</incoming>
+      <outgoing>F_24</outgoing>
+      <outgoing>F_25</outgoing>
+    </exclusiveGateway>
+    <task id="T_save_usr" name="Guardar usuario (contraseña con hash bcrypt)">
+      <incoming>F_24</incoming>
+      <outgoing>F_26</outgoing>
+    </task>
+    <task id="T_login" name="Iniciar sesión">
+      <incoming>F_20</incoming>
+      <incoming>F_26</incoming>
+      <incoming>F_30</incoming>
+      <outgoing>F_27</outgoing>
+    </task>
+    <task id="T_valid" name="Validar credenciales con bcrypt">
+      <incoming>F_27</incoming>
+      <outgoing>F_28</outgoing>
+    </task>
+    <exclusiveGateway id="G_cred" name="¿Credenciales válidas?">
+      <incoming>F_28</incoming>
+      <outgoing>F_29</outgoing>
+      <outgoing>F_30</outgoing>
+    </exclusiveGateway>
+    <task id="T_consultar" name="Consultar paquetes">
+      <incoming>F_29</incoming>
+      <outgoing>F_31</outgoing>
+    </task>
+    <task id="T_listar" name="Listar paquetes con costo y cupos">
+      <incoming>F_31</incoming>
+      <outgoing>F_32</outgoing>
+    </task>
+    <task id="T_elegir" name="Elegir paquete y cantidad de personas">
+      <incoming>F_32</incoming>
+      <incoming>F_36</incoming>
+      <outgoing>F_33</outgoing>
+    </task>
+    <task id="T_verif" name="Verificar cupos disponibles">
+      <incoming>F_33</incoming>
+      <outgoing>F_34</outgoing>
+    </task>
+    <exclusiveGateway id="G_cupos" name="¿Hay cupos suficientes?">
+      <incoming>F_34</incoming>
+      <outgoing>F_35</outgoing>
+      <outgoing>F_36</outgoing>
+    </exclusiveGateway>
+    <task id="T_costo" name="Calcular costo de la reserva">
+      <incoming>F_35</incoming>
+      <outgoing>F_37</outgoing>
+    </task>
+    <task id="T_confirm" name="Revisar costo y confirmar reserva">
+      <incoming>F_37</incoming>
+      <outgoing>F_38</outgoing>
+    </task>
+    <exclusiveGateway id="G_conf" name="¿Confirma la reserva?">
+      <incoming>F_38</incoming>
+      <outgoing>F_39</outgoing>
+      <outgoing>F_40</outgoing>
+    </exclusiveGateway>
+    <endEvent id="Fin_desc" name="Reserva descartada">
+      <incoming>F_39</incoming>
+    </endEvent>
+    <parallelGateway id="P_split" name="">
+      <incoming>F_40</incoming>
+      <outgoing>F_41</outgoing>
+      <outgoing>F_42</outgoing>
+    </parallelGateway>
+    <task id="T_guardar" name="Guardar reserva (estado confirmada)">
+      <incoming>F_41</incoming>
+      <outgoing>F_43</outgoing>
+    </task>
+    <task id="T_descontar" name="Descontar cupos del paquete">
+      <incoming>F_42</incoming>
+      <outgoing>F_44</outgoing>
+    </task>
+    <parallelGateway id="P_join" name="">
+      <incoming>F_43</incoming>
+      <incoming>F_44</incoming>
+      <outgoing>F_45</outgoing>
+    </parallelGateway>
+    <task id="T_hist" name="Consultar historial de reservas">
+      <incoming>F_45</incoming>
+      <outgoing>F_46</outgoing>
+    </task>
+    <task id="T_obt" name="Obtener historial de reservas del cliente">
+      <incoming>F_46</incoming>
+      <outgoing>F_47</outgoing>
+    </task>
+    <exclusiveGateway id="G_cancel" name="¿Solicita cancelación?">
+      <incoming>F_47</incoming>
+      <outgoing>F_48</outgoing>
+      <outgoing>F_49</outgoing>
+    </exclusiveGateway>
+    <endEvent id="Fin_ok" name="Reserva confirmada">
+      <incoming>F_48</incoming>
+    </endEvent>
+    <task id="T_solic" name="Cambiar estado a cancelación solicitada">
+      <incoming>F_49</incoming>
+      <outgoing>F_50</outgoing>
+    </task>
+    <endEvent id="Fin_solic" name="Solicitud enviada">
+      <incoming>F_50</incoming>
+    </endEvent>
+    <task id="T_pend" name="Listar solicitudes pendientes">
+      <incoming>F_7</incoming>
+      <outgoing>F_51</outgoing>
+    </task>
+    <task id="T_revisar" name="Revisar solicitud de cancelación">
+      <incoming>F_51</incoming>
+      <outgoing>F_52</outgoing>
+    </task>
+    <exclusiveGateway id="G_aprueba" name="¿Aprueba la cancelación?">
+      <incoming>F_52</incoming>
+      <outgoing>F_53</outgoing>
+      <outgoing>F_54</outgoing>
+    </exclusiveGateway>
+    <task id="T_cancelar" name="Cancelar reserva y liberar cupos">
+      <incoming>F_53</incoming>
+      <outgoing>F_55</outgoing>
+    </task>
+    <endEvent id="Fin_cancel" name="Reserva cancelada">
+      <incoming>F_55</incoming>
+    </endEvent>
+    <task id="T_rechazar" name="Rechazar solicitud (vuelve a confirmada)">
+      <incoming>F_54</incoming>
+      <outgoing>F_56</outgoing>
+    </task>
+    <endEvent id="Fin_rech" name="Reserva sigue confirmada">
+      <incoming>F_56</incoming>
+    </endEvent>
+    <sequenceFlow id="F_0" sourceRef="Ini_adm" targetRef="T_login_adm"/>
+    <sequenceFlow id="F_1" sourceRef="T_login_adm" targetRef="T_valid_adm"/>
+    <sequenceFlow id="F_2" sourceRef="T_valid_adm" targetRef="G_cred_adm"/>
+    <sequenceFlow id="F_3" name="Sí" sourceRef="G_cred_adm" targetRef="G_menu"/>
+    <sequenceFlow id="F_4" name="No" sourceRef="G_cred_adm" targetRef="T_login_adm"/>
+    <sequenceFlow id="F_5" name="Destinos" sourceRef="G_menu" targetRef="T_dest"/>
+    <sequenceFlow id="F_6" name="Paquetes" sourceRef="G_menu" targetRef="T_paq"/>
+    <sequenceFlow id="F_7" name="Cancelaciones" sourceRef="G_menu" targetRef="T_pend"/>
+    <sequenceFlow id="F_8" sourceRef="T_dest" targetRef="T_val_dest"/>
+    <sequenceFlow id="F_9" sourceRef="T_val_dest" targetRef="G_dest"/>
+    <sequenceFlow id="F_10" name="Sí" sourceRef="G_dest" targetRef="T_save_dest"/>
+    <sequenceFlow id="F_11" name="No" sourceRef="G_dest" targetRef="T_dest"/>
+    <sequenceFlow id="F_12" sourceRef="T_save_dest" targetRef="Fin_dest"/>
+    <sequenceFlow id="F_13" sourceRef="T_paq" targetRef="T_val_paq"/>
+    <sequenceFlow id="F_14" sourceRef="T_val_paq" targetRef="G_paq"/>
+    <sequenceFlow id="F_15" name="Sí" sourceRef="G_paq" targetRef="T_costo_paq"/>
+    <sequenceFlow id="F_16" name="No" sourceRef="G_paq" targetRef="T_paq"/>
+    <sequenceFlow id="F_17" sourceRef="T_costo_paq" targetRef="T_save_paq"/>
+    <sequenceFlow id="F_18" sourceRef="T_save_paq" targetRef="Fin_paq"/>
+    <sequenceFlow id="F_19" sourceRef="Ini" targetRef="G_cuenta"/>
+    <sequenceFlow id="F_20" name="Sí" sourceRef="G_cuenta" targetRef="T_login"/>
+    <sequenceFlow id="F_21" name="No" sourceRef="G_cuenta" targetRef="T_reg"/>
+    <sequenceFlow id="F_22" sourceRef="T_reg" targetRef="T_val_reg"/>
+    <sequenceFlow id="F_23" sourceRef="T_val_reg" targetRef="G_reg"/>
+    <sequenceFlow id="F_24" name="Sí" sourceRef="G_reg" targetRef="T_save_usr"/>
+    <sequenceFlow id="F_25" name="No" sourceRef="G_reg" targetRef="T_reg"/>
+    <sequenceFlow id="F_26" sourceRef="T_save_usr" targetRef="T_login"/>
+    <sequenceFlow id="F_27" sourceRef="T_login" targetRef="T_valid"/>
+    <sequenceFlow id="F_28" sourceRef="T_valid" targetRef="G_cred"/>
+    <sequenceFlow id="F_29" name="Sí" sourceRef="G_cred" targetRef="T_consultar"/>
+    <sequenceFlow id="F_30" name="No" sourceRef="G_cred" targetRef="T_login"/>
+    <sequenceFlow id="F_31" sourceRef="T_consultar" targetRef="T_listar"/>
+    <sequenceFlow id="F_32" sourceRef="T_listar" targetRef="T_elegir"/>
+    <sequenceFlow id="F_33" sourceRef="T_elegir" targetRef="T_verif"/>
+    <sequenceFlow id="F_34" sourceRef="T_verif" targetRef="G_cupos"/>
+    <sequenceFlow id="F_35" name="Sí" sourceRef="G_cupos" targetRef="T_costo"/>
+    <sequenceFlow id="F_36" name="No" sourceRef="G_cupos" targetRef="T_elegir"/>
+    <sequenceFlow id="F_37" sourceRef="T_costo" targetRef="T_confirm"/>
+    <sequenceFlow id="F_38" sourceRef="T_confirm" targetRef="G_conf"/>
+    <sequenceFlow id="F_39" name="No" sourceRef="G_conf" targetRef="Fin_desc"/>
+    <sequenceFlow id="F_40" name="Sí" sourceRef="G_conf" targetRef="P_split"/>
+    <sequenceFlow id="F_41" sourceRef="P_split" targetRef="T_guardar"/>
+    <sequenceFlow id="F_42" sourceRef="P_split" targetRef="T_descontar"/>
+    <sequenceFlow id="F_43" sourceRef="T_guardar" targetRef="P_join"/>
+    <sequenceFlow id="F_44" sourceRef="T_descontar" targetRef="P_join"/>
+    <sequenceFlow id="F_45" sourceRef="P_join" targetRef="T_hist"/>
+    <sequenceFlow id="F_46" sourceRef="T_hist" targetRef="T_obt"/>
+    <sequenceFlow id="F_47" sourceRef="T_obt" targetRef="G_cancel"/>
+    <sequenceFlow id="F_48" name="No" sourceRef="G_cancel" targetRef="Fin_ok"/>
+    <sequenceFlow id="F_49" name="Sí" sourceRef="G_cancel" targetRef="T_solic"/>
+    <sequenceFlow id="F_50" sourceRef="T_solic" targetRef="Fin_solic"/>
+    <sequenceFlow id="F_51" sourceRef="T_pend" targetRef="T_revisar"/>
+    <sequenceFlow id="F_52" sourceRef="T_revisar" targetRef="G_aprueba"/>
+    <sequenceFlow id="F_53" name="Sí" sourceRef="G_aprueba" targetRef="T_cancelar"/>
+    <sequenceFlow id="F_54" name="No" sourceRef="G_aprueba" targetRef="T_rechazar"/>
+    <sequenceFlow id="F_55" sourceRef="T_cancelar" targetRef="Fin_cancel"/>
+    <sequenceFlow id="F_56" sourceRef="T_rechazar" targetRef="Fin_rech"/>
+  </process>
+  <bpmndi:BPMNDiagram id="Diagram_1">
+    <bpmndi:BPMNPlane id="Plane_1" bpmnElement="Collab_1">
+      <bpmndi:BPMNShape id="Pool_1_di" bpmnElement="Pool_1" isHorizontal="true"><dc:Bounds x="40" y="40" width="6310" height="830"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Lane_0_di" bpmnElement="Lane_0" isHorizontal="true"><dc:Bounds x="70" y="40" width="6280" height="260"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Lane_1_di" bpmnElement="Lane_1" isHorizontal="true"><dc:Bounds x="70" y="300" width="6280" height="300"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Lane_2_di" bpmnElement="Lane_2" isHorizontal="true"><dc:Bounds x="70" y="600" width="6280" height="270"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Ini_adm_di" bpmnElement="Ini_adm"><dc:Bounds x="169" y="717" width="36" height="36"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="T_login_adm_di" bpmnElement="T_login_adm"><dc:Bounds x="267" y="700" width="110" height="70"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="T_valid_adm_di" bpmnElement="T_valid_adm"><dc:Bounds x="402" y="375" width="110" height="70"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="G_cred_adm_di" bpmnElement="G_cred_adm" isMarkerVisible="true"><dc:Bounds x="567" y="385" width="50" height="50"/><bpmndi:BPMNLabel><dc:Bounds x="522" y="351" width="140" height="30"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="G_menu_di" bpmnElement="G_menu" isMarkerVisible="true"><dc:Bounds x="702" y="710" width="50" height="50"/><bpmndi:BPMNLabel><dc:Bounds x="632" y="672" width="90" height="34"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="T_dest_di" bpmnElement="T_dest"><dc:Bounds x="807" y="620" width="110" height="70"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="T_val_dest_di" bpmnElement="T_val_dest"><dc:Bounds x="942" y="375" width="110" height="70"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="G_dest_di" bpmnElement="G_dest" isMarkerVisible="true"><dc:Bounds x="1107" y="385" width="50" height="50"/><bpmndi:BPMNLabel><dc:Bounds x="1062" y="351" width="140" height="30"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="T_save_dest_di" bpmnElement="T_save_dest"><dc:Bounds x="1212" y="375" width="110" height="70"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Fin_dest_di" bpmnElement="Fin_dest"><dc:Bounds x="1384" y="392" width="36" height="36"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="T_paq_di" bpmnElement="T_paq"><dc:Bounds x="1482" y="700" width="110" height="70"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="T_val_paq_di" bpmnElement="T_val_paq"><dc:Bounds x="1617" y="375" width="110" height="70"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="G_paq_di" bpmnElement="G_paq" isMarkerVisible="true"><dc:Bounds x="1782" y="385" width="50" height="50"/><bpmndi:BPMNLabel><dc:Bounds x="1737" y="351" width="140" height="30"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="T_costo_paq_di" bpmnElement="T_costo_paq"><dc:Bounds x="1887" y="375" width="110" height="70"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="T_save_paq_di" bpmnElement="T_save_paq"><dc:Bounds x="2022" y="375" width="110" height="70"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Fin_paq_di" bpmnElement="Fin_paq"><dc:Bounds x="2194" y="392" width="36" height="36"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Ini_di" bpmnElement="Ini"><dc:Bounds x="2329" y="102" width="36" height="36"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="G_cuenta_di" bpmnElement="G_cuenta" isMarkerVisible="true"><dc:Bounds x="2457" y="95" width="50" height="50"/><bpmndi:BPMNLabel><dc:Bounds x="2412" y="61" width="140" height="30"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="T_reg_di" bpmnElement="T_reg"><dc:Bounds x="2562" y="200" width="110" height="70"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="T_val_reg_di" bpmnElement="T_val_reg"><dc:Bounds x="2697" y="375" width="110" height="70"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="G_reg_di" bpmnElement="G_reg" isMarkerVisible="true"><dc:Bounds x="2862" y="385" width="50" height="50"/><bpmndi:BPMNLabel><dc:Bounds x="2792" y="347" width="90" height="34"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="T_save_usr_di" bpmnElement="T_save_usr"><dc:Bounds x="2967" y="375" width="110" height="70"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="T_login_di" bpmnElement="T_login"><dc:Bounds x="3102" y="85" width="110" height="70"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="T_valid_di" bpmnElement="T_valid"><dc:Bounds x="3237" y="375" width="110" height="70"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="G_cred_di" bpmnElement="G_cred" isMarkerVisible="true"><dc:Bounds x="3402" y="385" width="50" height="50"/><bpmndi:BPMNLabel><dc:Bounds x="3332" y="347" width="90" height="34"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="T_consultar_di" bpmnElement="T_consultar"><dc:Bounds x="3507" y="85" width="110" height="70"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="T_listar_di" bpmnElement="T_listar"><dc:Bounds x="3642" y="375" width="110" height="70"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="T_elegir_di" bpmnElement="T_elegir"><dc:Bounds x="3777" y="85" width="110" height="70"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="T_verif_di" bpmnElement="T_verif"><dc:Bounds x="3912" y="375" width="110" height="70"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="G_cupos_di" bpmnElement="G_cupos" isMarkerVisible="true"><dc:Bounds x="4077" y="385" width="50" height="50"/><bpmndi:BPMNLabel><dc:Bounds x="4032" y="351" width="140" height="30"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="T_costo_di" bpmnElement="T_costo"><dc:Bounds x="4182" y="375" width="110" height="70"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="T_confirm_di" bpmnElement="T_confirm"><dc:Bounds x="4317" y="85" width="110" height="70"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="G_conf_di" bpmnElement="G_conf" isMarkerVisible="true"><dc:Bounds x="4482" y="95" width="50" height="50"/><bpmndi:BPMNLabel><dc:Bounds x="4437" y="61" width="140" height="30"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Fin_desc_di" bpmnElement="Fin_desc"><dc:Bounds x="4624" y="102" width="36" height="36"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="P_split_di" bpmnElement="P_split"><dc:Bounds x="4617" y="385" width="50" height="50"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="T_guardar_di" bpmnElement="T_guardar"><dc:Bounds x="4722" y="320" width="110" height="70"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="T_descontar_di" bpmnElement="T_descontar"><dc:Bounds x="4722" y="430" width="110" height="70"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="P_join_di" bpmnElement="P_join"><dc:Bounds x="4887" y="385" width="50" height="50"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="T_hist_di" bpmnElement="T_hist"><dc:Bounds x="4992" y="85" width="110" height="70"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="T_obt_di" bpmnElement="T_obt"><dc:Bounds x="5127" y="375" width="110" height="70"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="G_cancel_di" bpmnElement="G_cancel" isMarkerVisible="true"><dc:Bounds x="5292" y="95" width="50" height="50"/><bpmndi:BPMNLabel><dc:Bounds x="5247" y="61" width="140" height="30"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Fin_ok_di" bpmnElement="Fin_ok"><dc:Bounds x="5434" y="102" width="36" height="36"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="T_solic_di" bpmnElement="T_solic"><dc:Bounds x="5397" y="375" width="110" height="70"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Fin_solic_di" bpmnElement="Fin_solic"><dc:Bounds x="5569" y="392" width="36" height="36"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="T_pend_di" bpmnElement="T_pend"><dc:Bounds x="5667" y="375" width="110" height="70"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="T_revisar_di" bpmnElement="T_revisar"><dc:Bounds x="5802" y="700" width="110" height="70"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="G_aprueba_di" bpmnElement="G_aprueba" isMarkerVisible="true"><dc:Bounds x="5967" y="710" width="50" height="50"/><bpmndi:BPMNLabel><dc:Bounds x="5897" y="672" width="90" height="34"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="T_cancelar_di" bpmnElement="T_cancelar"><dc:Bounds x="6072" y="375" width="110" height="70"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Fin_cancel_di" bpmnElement="Fin_cancel"><dc:Bounds x="6244" y="392" width="36" height="36"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="T_rechazar_di" bpmnElement="T_rechazar"><dc:Bounds x="6072" y="700" width="110" height="70"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Fin_rech_di" bpmnElement="Fin_rech"><dc:Bounds x="6244" y="717" width="36" height="36"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Grp_cat_di" bpmnElement="Grp_cat"><dc:Bounds x="126" y="308" width="2146" height="554"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Grp_res_di" bpmnElement="Grp_res"><dc:Bounds x="2286" y="48" width="2693" height="544"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Grp_can_di" bpmnElement="Grp_can"><dc:Bounds x="4993" y="48" width="1336" height="814"/></bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="F_0_di" bpmnElement="F_0">
+        <di:waypoint x="205" y="735"/>
+        <di:waypoint x="267" y="735"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_1_di" bpmnElement="F_1">
+        <di:waypoint x="322" y="700"/>
+        <di:waypoint x="322" y="410"/>
+        <di:waypoint x="402" y="410"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_2_di" bpmnElement="F_2">
+        <di:waypoint x="512" y="410"/>
+        <di:waypoint x="567" y="410"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_3_di" bpmnElement="F_3">
+        <di:waypoint x="617" y="410"/>
+        <di:waypoint x="634" y="410"/>
+        <di:waypoint x="634" y="735"/>
+        <di:waypoint x="702" y="735"/>
+        <bpmndi:BPMNLabel><dc:Bounds x="625" y="392" width="22" height="14"/></bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_4_di" bpmnElement="F_4">
+        <di:waypoint x="592" y="435"/>
+        <di:waypoint x="592" y="735"/>
+        <di:waypoint x="377" y="735"/>
+        <bpmndi:BPMNLabel><dc:Bounds x="598" y="439" width="22" height="14"/></bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_5_di" bpmnElement="F_5">
+        <di:waypoint x="727" y="710"/>
+        <di:waypoint x="727" y="655"/>
+        <di:waypoint x="807" y="655"/>
+        <bpmndi:BPMNLabel><dc:Bounds x="733" y="690" width="22" height="14"/></bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_6_di" bpmnElement="F_6">
+        <di:waypoint x="752" y="735"/>
+        <di:waypoint x="1482" y="735"/>
+        <bpmndi:BPMNLabel><dc:Bounds x="760" y="717" width="22" height="14"/></bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_7_di" bpmnElement="F_7">
+        <di:waypoint x="727" y="760"/>
+        <di:waypoint x="727" y="830"/>
+        <di:waypoint x="5722" y="830"/>
+        <di:waypoint x="5722" y="445"/>
+        <bpmndi:BPMNLabel><dc:Bounds x="733" y="764" width="22" height="14"/></bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_8_di" bpmnElement="F_8">
+        <di:waypoint x="862" y="620"/>
+        <di:waypoint x="862" y="410"/>
+        <di:waypoint x="942" y="410"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_9_di" bpmnElement="F_9">
+        <di:waypoint x="1052" y="410"/>
+        <di:waypoint x="1107" y="410"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_10_di" bpmnElement="F_10">
+        <di:waypoint x="1157" y="410"/>
+        <di:waypoint x="1212" y="410"/>
+        <bpmndi:BPMNLabel><dc:Bounds x="1165" y="392" width="22" height="14"/></bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_11_di" bpmnElement="F_11">
+        <di:waypoint x="1132" y="435"/>
+        <di:waypoint x="1132" y="655"/>
+        <di:waypoint x="917" y="655"/>
+        <bpmndi:BPMNLabel><dc:Bounds x="1138" y="439" width="22" height="14"/></bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_12_di" bpmnElement="F_12">
+        <di:waypoint x="1322" y="410"/>
+        <di:waypoint x="1384" y="410"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_13_di" bpmnElement="F_13">
+        <di:waypoint x="1537" y="700"/>
+        <di:waypoint x="1537" y="410"/>
+        <di:waypoint x="1617" y="410"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_14_di" bpmnElement="F_14">
+        <di:waypoint x="1727" y="410"/>
+        <di:waypoint x="1782" y="410"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_15_di" bpmnElement="F_15">
+        <di:waypoint x="1832" y="410"/>
+        <di:waypoint x="1887" y="410"/>
+        <bpmndi:BPMNLabel><dc:Bounds x="1840" y="392" width="22" height="14"/></bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_16_di" bpmnElement="F_16">
+        <di:waypoint x="1807" y="435"/>
+        <di:waypoint x="1807" y="735"/>
+        <di:waypoint x="1592" y="735"/>
+        <bpmndi:BPMNLabel><dc:Bounds x="1813" y="439" width="22" height="14"/></bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_17_di" bpmnElement="F_17">
+        <di:waypoint x="1997" y="410"/>
+        <di:waypoint x="2022" y="410"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_18_di" bpmnElement="F_18">
+        <di:waypoint x="2132" y="410"/>
+        <di:waypoint x="2194" y="410"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_19_di" bpmnElement="F_19">
+        <di:waypoint x="2365" y="120"/>
+        <di:waypoint x="2457" y="120"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_20_di" bpmnElement="F_20">
+        <di:waypoint x="2507" y="120"/>
+        <di:waypoint x="3102" y="120"/>
+        <bpmndi:BPMNLabel><dc:Bounds x="2515" y="102" width="22" height="14"/></bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_21_di" bpmnElement="F_21">
+        <di:waypoint x="2482" y="145"/>
+        <di:waypoint x="2482" y="235"/>
+        <di:waypoint x="2562" y="235"/>
+        <bpmndi:BPMNLabel><dc:Bounds x="2488" y="149" width="22" height="14"/></bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_22_di" bpmnElement="F_22">
+        <di:waypoint x="2617" y="270"/>
+        <di:waypoint x="2617" y="410"/>
+        <di:waypoint x="2697" y="410"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_23_di" bpmnElement="F_23">
+        <di:waypoint x="2807" y="410"/>
+        <di:waypoint x="2862" y="410"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_24_di" bpmnElement="F_24">
+        <di:waypoint x="2912" y="410"/>
+        <di:waypoint x="2967" y="410"/>
+        <bpmndi:BPMNLabel><dc:Bounds x="2920" y="392" width="22" height="14"/></bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_25_di" bpmnElement="F_25">
+        <di:waypoint x="2887" y="385"/>
+        <di:waypoint x="2887" y="235"/>
+        <di:waypoint x="2672" y="235"/>
+        <bpmndi:BPMNLabel><dc:Bounds x="2893" y="365" width="22" height="14"/></bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_26_di" bpmnElement="F_26">
+        <di:waypoint x="3077" y="410"/>
+        <di:waypoint x="3127" y="410"/>
+        <di:waypoint x="3127" y="155"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_27_di" bpmnElement="F_27">
+        <di:waypoint x="3187" y="155"/>
+        <di:waypoint x="3187" y="410"/>
+        <di:waypoint x="3237" y="410"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_28_di" bpmnElement="F_28">
+        <di:waypoint x="3347" y="410"/>
+        <di:waypoint x="3402" y="410"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_29_di" bpmnElement="F_29">
+        <di:waypoint x="3452" y="410"/>
+        <di:waypoint x="3562" y="410"/>
+        <di:waypoint x="3562" y="155"/>
+        <bpmndi:BPMNLabel><dc:Bounds x="3460" y="392" width="22" height="14"/></bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_30_di" bpmnElement="F_30">
+        <di:waypoint x="3427" y="385"/>
+        <di:waypoint x="3427" y="120"/>
+        <di:waypoint x="3212" y="120"/>
+        <bpmndi:BPMNLabel><dc:Bounds x="3433" y="365" width="22" height="14"/></bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_31_di" bpmnElement="F_31">
+        <di:waypoint x="3617" y="120"/>
+        <di:waypoint x="3630" y="120"/>
+        <di:waypoint x="3630" y="410"/>
+        <di:waypoint x="3642" y="410"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_32_di" bpmnElement="F_32">
+        <di:waypoint x="3697" y="375"/>
+        <di:waypoint x="3697" y="120"/>
+        <di:waypoint x="3777" y="120"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_33_di" bpmnElement="F_33">
+        <di:waypoint x="3887" y="120"/>
+        <di:waypoint x="3967" y="120"/>
+        <di:waypoint x="3967" y="375"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_34_di" bpmnElement="F_34">
+        <di:waypoint x="4022" y="410"/>
+        <di:waypoint x="4077" y="410"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_35_di" bpmnElement="F_35">
+        <di:waypoint x="4127" y="410"/>
+        <di:waypoint x="4182" y="410"/>
+        <bpmndi:BPMNLabel><dc:Bounds x="4135" y="392" width="22" height="14"/></bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_36_di" bpmnElement="F_36">
+        <di:waypoint x="4102" y="435"/>
+        <di:waypoint x="4102" y="582"/>
+        <di:waypoint x="3832" y="582"/>
+        <di:waypoint x="3832" y="155"/>
+        <bpmndi:BPMNLabel><dc:Bounds x="4108" y="439" width="22" height="14"/></bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_37_di" bpmnElement="F_37">
+        <di:waypoint x="4292" y="410"/>
+        <di:waypoint x="4372" y="410"/>
+        <di:waypoint x="4372" y="155"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_38_di" bpmnElement="F_38">
+        <di:waypoint x="4427" y="120"/>
+        <di:waypoint x="4482" y="120"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_39_di" bpmnElement="F_39">
+        <di:waypoint x="4532" y="120"/>
+        <di:waypoint x="4624" y="120"/>
+        <bpmndi:BPMNLabel><dc:Bounds x="4540" y="102" width="22" height="14"/></bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_40_di" bpmnElement="F_40">
+        <di:waypoint x="4507" y="145"/>
+        <di:waypoint x="4507" y="410"/>
+        <di:waypoint x="4617" y="410"/>
+        <bpmndi:BPMNLabel><dc:Bounds x="4513" y="149" width="22" height="14"/></bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_41_di" bpmnElement="F_41">
+        <di:waypoint x="4642" y="385"/>
+        <di:waypoint x="4642" y="355"/>
+        <di:waypoint x="4722" y="355"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_42_di" bpmnElement="F_42">
+        <di:waypoint x="4642" y="435"/>
+        <di:waypoint x="4642" y="465"/>
+        <di:waypoint x="4722" y="465"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_43_di" bpmnElement="F_43">
+        <di:waypoint x="4832" y="355"/>
+        <di:waypoint x="4912" y="355"/>
+        <di:waypoint x="4912" y="385"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_44_di" bpmnElement="F_44">
+        <di:waypoint x="4832" y="465"/>
+        <di:waypoint x="4912" y="465"/>
+        <di:waypoint x="4912" y="435"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_45_di" bpmnElement="F_45">
+        <di:waypoint x="4937" y="410"/>
+        <di:waypoint x="5017" y="410"/>
+        <di:waypoint x="5017" y="155"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_46_di" bpmnElement="F_46">
+        <di:waypoint x="5077" y="155"/>
+        <di:waypoint x="5077" y="410"/>
+        <di:waypoint x="5127" y="410"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_47_di" bpmnElement="F_47">
+        <di:waypoint x="5182" y="375"/>
+        <di:waypoint x="5182" y="120"/>
+        <di:waypoint x="5292" y="120"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_48_di" bpmnElement="F_48">
+        <di:waypoint x="5342" y="120"/>
+        <di:waypoint x="5434" y="120"/>
+        <bpmndi:BPMNLabel><dc:Bounds x="5350" y="102" width="22" height="14"/></bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_49_di" bpmnElement="F_49">
+        <di:waypoint x="5317" y="145"/>
+        <di:waypoint x="5317" y="410"/>
+        <di:waypoint x="5397" y="410"/>
+        <bpmndi:BPMNLabel><dc:Bounds x="5323" y="149" width="22" height="14"/></bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_50_di" bpmnElement="F_50">
+        <di:waypoint x="5507" y="410"/>
+        <di:waypoint x="5569" y="410"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_51_di" bpmnElement="F_51">
+        <di:waypoint x="5777" y="410"/>
+        <di:waypoint x="5857" y="410"/>
+        <di:waypoint x="5857" y="700"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_52_di" bpmnElement="F_52">
+        <di:waypoint x="5912" y="735"/>
+        <di:waypoint x="5967" y="735"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_53_di" bpmnElement="F_53">
+        <di:waypoint x="5992" y="710"/>
+        <di:waypoint x="5992" y="410"/>
+        <di:waypoint x="6072" y="410"/>
+        <bpmndi:BPMNLabel><dc:Bounds x="5998" y="690" width="22" height="14"/></bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_54_di" bpmnElement="F_54">
+        <di:waypoint x="6017" y="735"/>
+        <di:waypoint x="6072" y="735"/>
+        <bpmndi:BPMNLabel><dc:Bounds x="6025" y="717" width="22" height="14"/></bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_55_di" bpmnElement="F_55">
+        <di:waypoint x="6182" y="410"/>
+        <di:waypoint x="6244" y="410"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_56_di" bpmnElement="F_56">
+        <di:waypoint x="6182" y="735"/>
+        <di:waypoint x="6244" y="735"/>
+      </bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</definitions>
