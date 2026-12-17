@@ -14,10 +14,10 @@ para compartirlos con mis compañeros.
 |---|---|---|
 | `Diagrama-viajes-intermedia-corregido.drawio` | Diagrama de clases UML (versión final): página 1 clases del dominio, página 2 tablas de la base de datos | [app.diagrams.net](https://app.diagrams.net) |
 | `Diagrama-casos-de-uso.drawio` | Diagrama de casos de uso, versión final (cliente y administrador) | app.diagrams.net |
-| `BPMN-Viajes-Aventura-completo.bpm` / `.png` / `.bpmn` | BPMN completo del proceso (carriles Cliente, Sistema, Administrador): catálogo, reserva y cancelación | Bizagi Modeler (`.bpm`), cualquier visor de imágenes (`.png`) o herramienta BPMN 2.0 (`.bpmn`) |
-| `BPMN-Reserva-de-paquete.bpm` / `.png` / `.bpmn` | Versión anterior del BPMN, solo la reserva de un paquete (se deja como historial) | Igual que el anterior |
+| `BPMN-Viajes-Aventura-completo.bpm` / `.png` | BPMN del proceso completo (versión final, única): un pool con carriles Cliente, Sistema y Administrador; gestión del catálogo, registro y reserva, historial y cancelación | Bizagi Modeler (`.bpm`) o cualquier visor de imágenes (`.png`) |
 
-El BPMN que se entrega es el **completo**, porque el profesor pidió un solo diagrama.
+Hay un solo BPMN porque el profesor pidió un único diagrama del proceso. El `.png` es la
+imagen exportada desde Bizagi de esa misma versión.
 
 ## Notas
 
