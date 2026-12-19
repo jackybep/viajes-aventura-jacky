@@ -2,25 +2,44 @@
 
 Repositorio personal con mi trabajo para el proyecto en equipo **Viajes Aventura**
 (Evaluación ES3, Unidad 4, Programación Orientada a Objeto Seguro, INACAP).
-
-El código del sistema vive en el repositorio del equipo; aquí dejo los diagramas que hice
-para compartirlos con mis compañeros.
+Sistema en Python para una agencia de viajes: destinos, paquetes turísticos,
+usuarios con inicio de sesión y reservas con historial.
 
 ## Contenido
+
+| Carpeta | Qué hay |
+|---|---|
+| `codigo/` | Código del sistema en Python |
+| `diagramas/` | Diagramas UML y BPMN |
+| `informe/` | Informe técnico del proyecto (`.docx`) |
+
+### `codigo/`
+
+| Ruta | Qué es |
+|---|---|
+| `main.py` | Menús de consola; punto de entrada del programa |
+| `model/` | Clases del dominio (`Usuario`, `Destino`, `PaqueteTuristico`, `PaqueteDestino`, `Reserva`), conexión a la BD (`ConexionBDD.py`) y hash de contraseñas con bcrypt (`Seguridad.py`) |
+| `controller/` | Operaciones con la base de datos de cada entidad (consultas SQL parametrizadas) |
+| `sql/viajes_bd.sql` | Script que crea la base de datos `viajes_bd` y sus tablas en MySQL |
+| `requirements.txt` | Librerías necesarias (`bcrypt`, `mysql-connector-python`) |
+
+**Cómo ejecutarlo**
+
+1. Ejecutar `codigo/sql/viajes_bd.sql` en MySQL (por ejemplo en phpMyAdmin, pestaña SQL).
+2. Instalar las dependencias: `pip install -r codigo/requirements.txt`
+3. Entrar a la carpeta y ejecutar: `cd codigo` y luego `python main.py`
+
+La contraseña de MySQL no está escrita en el código: se lee de la variable de entorno
+`VIAJES_BD_CONTRASENA` o el programa la pide al iniciar, sin mostrarla en pantalla.
 
 ### `diagramas/`
 
 | Archivo | Qué es | Cómo abrirlo |
 |---|---|---|
-| `Diagrama-viajes-intermedia-corregido.drawio` | Diagrama de clases UML (versión final): página 1 clases del dominio, página 2 tablas de la base de datos | [app.diagrams.net](https://app.diagrams.net) |
-| `Diagrama-casos-de-uso.drawio` | Diagrama de casos de uso, versión final (cliente y administrador) | app.diagrams.net |
-| `BPMN-Viajes-Aventura-completo.bpm` / `.png` | BPMN del proceso completo (versión final, única): un pool con carriles Cliente, Sistema y Administrador; gestión del catálogo, registro y reserva, historial y cancelación | Bizagi Modeler (`.bpm`) o cualquier visor de imágenes (`.png`) |
-
-Hay un solo BPMN porque el profesor pidió un único diagrama del proceso. El `.png` es la
-imagen exportada desde Bizagi de esa misma versión.
+| `Diagrama-viajes-intermedia-corregido.drawio` | Diagrama de clases UML: página 1 clases del dominio, página 2 tablas de la base de datos | [app.diagrams.net](https://app.diagrams.net) |
+| `Diagrama-casos-de-uso.drawio` | Diagrama de casos de uso (cliente y administrador) | app.diagrams.net |
+| `BPMN-Viajes-Aventura-completo.bpm` / `.png` | BPMN del proceso completo: carriles Cliente, Sistema y Administrador | Bizagi Modeler (`.bpm`) o cualquier visor de imágenes (`.png`) |
 
 ## Notas
 
-- Los diagramas de clases y casos de uso están en formato draw.io; para verlos como imagen,
-  abrirlos en app.diagrams.net y usar *Archivo > Exportar como > PNG*.
-- Este repositorio no contiene código, bases de datos ni contraseñas.
+- Este repositorio no contiene contraseñas, bases de datos ni entornos virtuales (ver `.gitignore`).
